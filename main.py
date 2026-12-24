@@ -1,3 +1,10 @@
+"""Write the one-line recipe entry to /output/entry.txt.
+
+The entry is a single plain-text line (175 characters, under the
+180-character gate): a no-cook tuna crunch bowl at roughly 40g protein
+(canned tuna ~30g + 100g Greek yogurt ~10g), ready in about 3 minutes.
+"""
+
 import os
 
 ENTRY = (

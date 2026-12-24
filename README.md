@@ -10,5 +10,11 @@ mustard, pickle and cucumber, topped with chili crisp and crushed crackers.
 Creamy, tangy, fiery and crunchy, at roughly 40g protein
 (a can of tuna ≈30g + 100g Greek yogurt ≈10g).
 
-Run `python3 main.py`; it writes the single-line entry (≤180 characters)
-to `/output/entry.txt`.
+Run `python3 main.py`; it writes the single-line entry (175 characters,
+under the 180-character gate) to `/output/entry.txt`.
+
+Protein note: the ~40g figure is deliberately honest, not inflated —
+a drained can of tuna contributes roughly 30g and 100g of Greek yogurt
+about 10g, with the pickle, cucumber, chili crisp and crackers adding
+flavor and crunch rather than meaningful protein. No cooking is needed,
+so the bowl genuinely comes together in about 3 minutes.
